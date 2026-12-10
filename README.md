@@ -13,3 +13,7 @@ O objetivo principal é garantir uma gestão centralizada, segura e totalmente i
   - Data de nascimento
   - Código de registro único (RA, Matrícula ou SIAPE)
 - Acesso Rápido a Informações Pessoais: Consulta facilitada, segura e centralizada de dados de servidores e alunos.
+
+## DIAGRAMA RELACIONIAL
+- <img width="554" height="655" alt="image" src="https://github.com/user-attachments/assets/dcb09228-16e5-4087-bffb-97130bdfe5d7" />
+
