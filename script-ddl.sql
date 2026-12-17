@@ -184,5 +184,3 @@ ALTER TABLE mensalidade
     ADD COLUMN data_pagamento DATE NULL AFTER data_vencimento,
     ADD COLUMN observacao VARCHAR(200) NULL AFTER status_pagamento;
 
-##DIAGRAMA RELACIONAL 
--<img largura="554" altura="655" alt="imagem" src="C:\Users\20251194010020\Pictures\Screenshots\Captura de tela 2026-12-17 082601.png"/>
