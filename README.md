@@ -14,6 +14,10 @@ O objetivo principal é garantir uma gestão centralizada, segura e totalmente i
   - Código de registro único (RA, Matrícula ou SIAPE)
 - Acesso Rápido a Informações Pessoais: Consulta facilitada, segura e centralizada de dados de servidores e alunos.
 
+## DIAGRAMA ENTIDADE E RELACIONAMENTO
+
+DRAW.IO
+
 ## DIAGRAMA RELACIONIAL
 
 <img width="677" height="549" alt="image" src="https://github.com/user-attachments/assets/21c0e032-c9e5-4d03-8092-717fffe2ba5c" />
