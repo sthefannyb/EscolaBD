@@ -16,7 +16,7 @@ O objetivo principal é garantir uma gestão centralizada, segura e totalmente i
 
 ## DIAGRAMA ENTIDADE E RELACIONAMENTO
 
-DRAW.IO
+<img width="677" heigth="549" alt="image" src="https://github.com/sthefannyb/EscolaBD/blob/main/DIAGRAMA-ER.png"/>
 
 ## DIAGRAMA RELACIONIAL
 
