@@ -15,6 +15,8 @@ O objetivo principal é garantir uma gestão centralizada, segura e totalmente i
 - Acesso Rápido a Informações Pessoais: Consulta facilitada, segura e centralizada de dados de servidores e alunos.
 
 ## DIAGRAMA RELACIONIAL
-- <img width="554" height="655" alt="image" src="https://github.com/user-attachments/assets/dcb09228-16e5-4087-bffb-97130bdfe5d7" />
+
+<img width="677" height="549" alt="image" src="https://github.com/user-attachments/assets/21c0e032-c9e5-4d03-8092-717fffe2ba5c" />
+
 
 
