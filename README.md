@@ -16,6 +16,5 @@ O objetivo principal é garantir uma gestão centralizada, segura e totalmente i
 
 ## DIAGRAMA RELACIONIAL
 - <img width="554" height="655" alt="image" src="https://github.com/user-attachments/assets/dcb09228-16e5-4087-bffb-97130bdfe5d7" />
-## DIAGRAMA RELACIONIAL
-- <img width="554" height="655" alt="image" src="https://github.com/sthefannyb/EscolaBD/blob/main/Captura%20de%20tela%202026-12-17%20082601.png"/>
+
 
